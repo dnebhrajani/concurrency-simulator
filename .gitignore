@@ -1,0 +1,48 @@
+# Compiled executables
+bakery_simulator
+*.out
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.lib
+*.so
+*.dylib
+
+# Debug symbols
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Core dumps
+core
+core.*
+
+# Input/output files
+*.txt
+!README.md
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+
+# Build directories
+build/
+bin/
+obj/
